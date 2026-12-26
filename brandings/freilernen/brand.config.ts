@@ -56,6 +56,11 @@ export default defineBranding({
   group: {
     descriptionMinLength: 10,
   },
+  theme: {
+    colorScheme: 'light dark',
+    // The e-mails stay light. Needs an Ocelot release with `theme.emailColorScheme`.
+    emailColorScheme: 'light',
+  },
   logos: {
     headerPath: 'assets/logo-horizontal.svg',
     headerMobilePath: 'assets/logo-horizontal.svg',
@@ -102,6 +107,8 @@ export default defineBranding({
     ],
   },
   assets: {
+    // The tokens of the brand: none are set on purpose, the framework colours apply.
+    tokens: 'assets/css/tokens.css',
     css: ['assets/css/branding.css'],
     html,
     favicon: 'assets/favicon.ico',
